@@ -3,7 +3,7 @@
   "name": "Fedora",
   "os_family": "linux",
   "homepage": "https://fedoraproject.org/",
-  "checked_at": "2026-11-30T05:25:42.153582439Z",
+  "checked_at": "2026-12-01T05:30:18.300397701Z",
   "dev_channel": null,
   "releases": [
     {
@@ -22,14 +22,6 @@
       "title": "Fedora 44",
       "aliases": [],
       "eol_date": "2027-06-02",
-      "osinfo": null
-    },
-    {
-      "id": "43",
-      "version": "43",
-      "title": "Fedora 43",
-      "aliases": [],
-      "eol_date": "2026-12-02",
       "osinfo": null
     }
   ]

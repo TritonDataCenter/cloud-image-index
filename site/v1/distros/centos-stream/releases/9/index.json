@@ -3,10 +3,10 @@
   "release": "9",
   "builds": [
     {
-      "build": "20261124.0",
+      "build": "20261130.0",
       "point_release": null,
       "published_at": null,
-      "first_seen": "2026-11-25T05:23:34.587968515Z",
+      "first_seen": "2026-12-01T05:30:20.942478161Z",
       "osinfo": null,
       "artifacts": [
         {
@@ -20,10 +20,10 @@
             "nocloud"
           ],
           "ssh_key_injection": true,
-          "size": 1277493248,
+          "size": 1275985920,
           "locations": [
             {
-              "url": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-GenericCloud-9-20261124.0.x86_64.qcow2",
+              "url": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-GenericCloud-9-20261130.0.x86_64.qcow2",
               "kind": "primary",
               "redirects_off_host": false
             }
@@ -32,18 +32,18 @@
             "digests": [
               {
                 "algorithm": "sha256",
-                "value": "ff634dc597a8e19ac04eeca177701edf6e4b6d7caa95d56a741d67ca8be1d014",
+                "value": "f15b66ceb85e6ccba19f0b06a5783e3e519a9713a641d4ac1711a042b0344365",
                 "source": {
-                  "url": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-GenericCloud-9-20261124.0.x86_64.qcow2.SHA256SUM",
+                  "url": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-GenericCloud-9-20261130.0.x86_64.qcow2.SHA256SUM",
                   "format": "bsd",
-                  "filename": "CentOS-Stream-GenericCloud-9-20261124.0.x86_64.qcow2"
+                  "filename": "CentOS-Stream-GenericCloud-9-20261130.0.x86_64.qcow2"
                 }
               }
             ],
             "signatures": [],
             "http": {
-              "last_modified": "Wed, 25 Nov 2026 02:56:16 GMT",
-              "etag": "\"4c250000-66110f8811ae5\""
+              "last_modified": "Tue, 01 Dec 2026 02:37:55 GMT",
+              "etag": "\"4c0e0000-6618969ec000e\""
             }
           }
         }

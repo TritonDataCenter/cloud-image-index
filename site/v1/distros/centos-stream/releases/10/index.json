@@ -3,10 +3,10 @@
   "release": "10",
   "builds": [
     {
-      "build": "20261124.0",
+      "build": "20261130.0",
       "point_release": null,
       "published_at": null,
-      "first_seen": "2026-11-25T05:23:34.587968515Z",
+      "first_seen": "2026-12-01T05:30:20.942478161Z",
       "osinfo": null,
       "artifacts": [
         {
@@ -20,10 +20,10 @@
             "nocloud"
           ],
           "ssh_key_injection": true,
-          "size": 1091698688,
+          "size": 1093730304,
           "locations": [
             {
-              "url": "https://cloud.centos.org/centos/10-stream/x86_64/images/CentOS-Stream-GenericCloud-10-20261124.0.x86_64.qcow2",
+              "url": "https://cloud.centos.org/centos/10-stream/x86_64/images/CentOS-Stream-GenericCloud-10-20261130.0.x86_64.qcow2",
               "kind": "primary",
               "redirects_off_host": false
             }
@@ -32,18 +32,18 @@
             "digests": [
               {
                 "algorithm": "sha256",
-                "value": "66de9ff6dbfee457c672c005778d8b6e37c6e01260af31135b6830e02613889c",
+                "value": "8eef589b5934dd8b3b96fc974a3b5a3d9b47fbf864ea08f9f1f82de13a09615f",
                 "source": {
-                  "url": "https://cloud.centos.org/centos/10-stream/x86_64/images/CentOS-Stream-GenericCloud-10-20261124.0.x86_64.qcow2.SHA256SUM",
+                  "url": "https://cloud.centos.org/centos/10-stream/x86_64/images/CentOS-Stream-GenericCloud-10-20261130.0.x86_64.qcow2.SHA256SUM",
                   "format": "bsd",
-                  "filename": "CentOS-Stream-GenericCloud-10-20261124.0.x86_64.qcow2"
+                  "filename": "CentOS-Stream-GenericCloud-10-20261130.0.x86_64.qcow2"
                 }
               }
             ],
             "signatures": [],
             "http": {
-              "last_modified": "Wed, 25 Nov 2026 01:44:44 GMT",
-              "etag": "\"41120000-6610ff8a4c179\""
+              "last_modified": "Tue, 01 Dec 2026 01:26:48 GMT",
+              "etag": "\"41310000-661886b8ce099\""
             }
           }
         }
