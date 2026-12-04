@@ -3,10 +3,10 @@
   "release": "stonking",
   "builds": [
     {
-      "build": "20261123",
+      "build": "20261203",
       "point_release": null,
       "published_at": null,
-      "first_seen": "2026-11-27T05:23:38.182746810Z",
+      "first_seen": "2026-12-04T05:23:46.747610097Z",
       "osinfo": null,
       "artifacts": [
         {
@@ -20,10 +20,10 @@
             "nocloud"
           ],
           "ssh_key_injection": true,
-          "size": 860441600,
+          "size": 860829184,
           "locations": [
             {
-              "url": "https://cloud-images.ubuntu.com/server/releases/stonking/release-20261123/ubuntu-26.10-server-cloudimg-amd64.img",
+              "url": "https://cloud-images.ubuntu.com/server/releases/stonking/release-20261203/ubuntu-26.10-server-cloudimg-amd64.img",
               "kind": "primary",
               "redirects_off_host": false
             }
@@ -32,9 +32,9 @@
             "digests": [
               {
                 "algorithm": "sha256",
-                "value": "3b7000faea3963aa6a7686b1f1cd48fb6f09055f09b363f2d75fc3276c319f9b",
+                "value": "6a412b880c4ba62ce0a4834eebaf62dcc922471f186198871694284799e18680",
                 "source": {
-                  "url": "https://cloud-images.ubuntu.com/server/releases/stonking/release-20261123/SHA256SUMS",
+                  "url": "https://cloud-images.ubuntu.com/server/releases/stonking/release-20261203/SHA256SUMS",
                   "format": "gnu",
                   "filename": "ubuntu-26.10-server-cloudimg-amd64.img"
                 }
@@ -42,15 +42,15 @@
             ],
             "signatures": [
               {
-                "url": "https://cloud-images.ubuntu.com/server/releases/stonking/release-20261123/SHA256SUMS.gpg",
+                "url": "https://cloud-images.ubuntu.com/server/releases/stonking/release-20261203/SHA256SUMS.gpg",
                 "kind": "pgp_detached",
-                "signs": "https://cloud-images.ubuntu.com/server/releases/stonking/release-20261123/SHA256SUMS",
+                "signs": "https://cloud-images.ubuntu.com/server/releases/stonking/release-20261203/SHA256SUMS",
                 "key_url": null
               }
             ],
             "http": {
-              "last_modified": "Thu, 26 Nov 2026 23:39:17 GMT",
-              "etag": "\"33494c00-6613673b2f6b7\""
+              "last_modified": "Thu, 03 Dec 2026 19:39:18 GMT",
+              "etag": "\"334f3600-661bfea56fce8\""
             }
           }
         }
