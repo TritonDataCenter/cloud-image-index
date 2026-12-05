@@ -3,10 +3,10 @@
   "release": "rolling",
   "builds": [
     {
-      "build": "20261121T172607Z",
+      "build": "20261204T212217Z",
       "point_release": null,
       "published_at": null,
-      "first_seen": "2026-11-22T05:22:02.734373606Z",
+      "first_seen": "2026-12-05T05:22:12.446813122Z",
       "osinfo": null,
       "artifacts": [
         {
@@ -18,10 +18,10 @@
           "firmware": [],
           "datasources": [],
           "ssh_key_injection": false,
-          "size": 224893882,
+          "size": 224789126,
           "locations": [
             {
-              "url": "https://us-central.manta.mnx.io/Joyent_Dev/public/SmartOS/20261121T172607Z/smartos-20261121T172607Z-USB.img.gz",
+              "url": "https://us-central.manta.mnx.io/Joyent_Dev/public/SmartOS/20261204T212217Z/smartos-20261204T212217Z-USB.img.gz",
               "kind": "primary",
               "redirects_off_host": false
             }
@@ -30,18 +30,18 @@
             "digests": [
               {
                 "algorithm": "sha256",
-                "value": "902b0d2fd1b28336748ec7ea959df97a18c79ebb84e72993a0e7821a84ad6173",
+                "value": "baf2eda3c13789531cb608186ee08ad4770b9c904163b90914e619c0a3e277af",
                 "source": {
-                  "url": "https://us-central.manta.mnx.io/Joyent_Dev/public/SmartOS/20261121T172607Z/sha256sums.txt",
+                  "url": "https://us-central.manta.mnx.io/Joyent_Dev/public/SmartOS/20261204T212217Z/sha256sums.txt",
                   "format": "gnu",
-                  "filename": "smartos-20261121T172607Z-USB.img.gz"
+                  "filename": "smartos-20261204T212217Z-USB.img.gz"
                 }
               }
             ],
             "signatures": [],
             "http": {
-              "last_modified": "Sat, 21 Nov 2026 20:35:58 GMT",
-              "etag": "148b1255-8974-4e3f-b752-c248a9898fe0"
+              "last_modified": "Sat, 05 Dec 2026 00:31:26 GMT",
+              "etag": "0aac2d10-3b21-4489-835c-5562081a61d1"
             }
           }
         }

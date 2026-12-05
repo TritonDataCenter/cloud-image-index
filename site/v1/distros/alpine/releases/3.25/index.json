@@ -1,0 +1,60 @@
+{
+  "distro": "alpine",
+  "release": "3.25",
+  "builds": [
+    {
+      "build": "3.25.0",
+      "point_release": "3.25.0",
+      "published_at": null,
+      "first_seen": "2026-12-05T05:22:22.761849106Z",
+      "osinfo": null,
+      "artifacts": [
+        {
+          "variant": "cloudinit",
+          "default_variant": true,
+          "arch": "x86_64",
+          "format": "qcow2",
+          "compression": "none",
+          "firmware": [],
+          "datasources": [
+            "nocloud"
+          ],
+          "ssh_key_injection": true,
+          "size": 160235520,
+          "locations": [
+            {
+              "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/cloud/alpine-3.25.0-x86_64-cloudinit-r0.qcow2",
+              "kind": "primary",
+              "redirects_off_host": false
+            }
+          ],
+          "integrity": {
+            "digests": [
+              {
+                "algorithm": "sha512",
+                "value": "af5290eea096885627ee65ec2642cdcf5fcd7737dfc0cb6c2bf5a7a4089639ba9d49a6f07fe535f87715f5efa687403474017d75e219bb505bc0b838697d22b2",
+                "source": {
+                  "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/cloud/alpine-3.25.0-x86_64-cloudinit-r0.qcow2.sha512",
+                  "format": "bare",
+                  "filename": null
+                }
+              }
+            ],
+            "signatures": [
+              {
+                "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/cloud/alpine-3.25.0-x86_64-cloudinit-r0.qcow2.asc",
+                "kind": "pgp_detached",
+                "signs": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/cloud/alpine-3.25.0-x86_64-cloudinit-r0.qcow2",
+                "key_url": null
+              }
+            ],
+            "http": {
+              "last_modified": "Fri, 04 Dec 2026 00:04:21 GMT",
+              "etag": "\"6b120385-98d0000\""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

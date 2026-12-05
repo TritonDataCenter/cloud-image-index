@@ -3,16 +3,24 @@
   "name": "Alpine Linux",
   "os_family": "linux",
   "homepage": "https://alpinelinux.org/",
-  "checked_at": "2026-12-04T05:23:47.923558528Z",
+  "checked_at": "2026-12-05T05:22:22.761849106Z",
   "dev_channel": null,
   "releases": [
+    {
+      "id": "3.25",
+      "version": "3.25.0",
+      "title": "Alpine Linux v3.25",
+      "aliases": [
+        "latest"
+      ],
+      "eol_date": "2028-11-01",
+      "osinfo": null
+    },
     {
       "id": "3.24",
       "version": "3.24.4",
       "title": "Alpine Linux v3.24",
-      "aliases": [
-        "latest"
-      ],
+      "aliases": [],
       "eol_date": "2028-06-01",
       "osinfo": null
     },
