@@ -1,12 +1,12 @@
 {
   "distro": "omnios",
-  "release": "20261120",
+  "release": "20261207",
   "builds": [
     {
-      "build": "20261120",
+      "build": "20261207",
       "point_release": null,
       "published_at": null,
-      "first_seen": "2026-11-21T05:21:59.024464818Z",
+      "first_seen": "2026-12-08T05:23:23.375972806Z",
       "osinfo": null,
       "artifacts": [
         {
@@ -20,10 +20,10 @@
             "nocloud"
           ],
           "ssh_key_injection": true,
-          "size": 1284898816,
+          "size": 1092419584,
           "locations": [
             {
-              "url": "https://downloads.omnios.org/media/bloody/omnios-bloody-20261120.cloud.vmdk",
+              "url": "https://downloads.omnios.org/media/bloody/omnios-bloody-20261207.cloud.vmdk",
               "kind": "primary",
               "redirects_off_host": false
             }
@@ -32,9 +32,9 @@
             "digests": [
               {
                 "algorithm": "sha256",
-                "value": "760ffe54b08343f8adcc6abd1466333fec9cb74909371aff448b0d3fffed5785",
+                "value": "eae2fc90b4a62b299be187e5ecc07544d96acab262e5a14193d237b12c0150f3",
                 "source": {
-                  "url": "https://downloads.omnios.org/media/bloody/omnios-bloody-20261120.cloud.vmdk.sha256",
+                  "url": "https://downloads.omnios.org/media/bloody/omnios-bloody-20261207.cloud.vmdk.sha256",
                   "format": "bare",
                   "filename": null
                 }
@@ -42,8 +42,8 @@
             ],
             "signatures": [],
             "http": {
-              "last_modified": "Fri, 20 Nov 2026 20:14:38 GMT",
-              "etag": "\"6b00aa2e-4c960000\""
+              "last_modified": "Mon, 07 Dec 2026 12:39:06 GMT",
+              "etag": "\"6b16a8ea-411d0000\""
             }
           }
         }

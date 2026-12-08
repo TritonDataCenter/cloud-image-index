@@ -3,10 +3,10 @@
   "release": "16.1",
   "builds": [
     {
-      "build": "16.1-Build3.48",
+      "build": "16.1-Build3.49",
       "point_release": null,
       "published_at": null,
-      "first_seen": "2026-12-07T05:24:59.990842702Z",
+      "first_seen": "2026-12-08T05:23:22.703790870Z",
       "osinfo": null,
       "artifacts": [
         {
@@ -20,10 +20,10 @@
             "nocloud"
           ],
           "ssh_key_injection": true,
-          "size": 341984768,
+          "size": 342416896,
           "locations": [
             {
-              "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.x86_64-Cloud-Build3.48.qcow2",
+              "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.x86_64-Cloud-Build3.49.qcow2",
               "kind": "primary",
               "redirects_off_host": true
             }
@@ -32,11 +32,11 @@
             "digests": [
               {
                 "algorithm": "sha256",
-                "value": "6d230a6f6a70886288100bcc31c63262ceaf8ea0914a9dd5a89c89f7167f81e7",
+                "value": "e7b4451d32e7f00a96af0e97ab6d2cd09dc1b46ef197d5ab6ae0440b7eefe8bb",
                 "source": {
-                  "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.x86_64-Cloud-Build3.48.qcow2.sha256",
+                  "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.x86_64-Cloud-Build3.49.qcow2.sha256",
                   "format": "gnu",
-                  "filename": "Leap-16.1-Minimal-VM.x86_64-Cloud-Build3.48.qcow2"
+                  "filename": "Leap-16.1-Minimal-VM.x86_64-Cloud-Build3.49.qcow2"
                 }
               }
             ],
