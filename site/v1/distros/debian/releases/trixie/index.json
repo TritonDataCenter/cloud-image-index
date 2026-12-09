@@ -3,10 +3,10 @@
   "release": "trixie",
   "builds": [
     {
-      "build": "20261130-2678",
+      "build": "20261208-2686",
       "point_release": "13.8",
       "published_at": null,
-      "first_seen": "2026-12-01T05:30:20.763875236Z",
+      "first_seen": "2026-12-09T05:27:10.957411053Z",
       "osinfo": null,
       "artifacts": [
         {
@@ -20,10 +20,10 @@
             "nocloud"
           ],
           "ssh_key_injection": true,
-          "size": 343998464,
+          "size": 342294528,
           "locations": [
             {
-              "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/debian-13-genericcloud-amd64-20261130-2678.qcow2",
+              "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/debian-13-genericcloud-amd64-20261208-2686.qcow2",
               "kind": "primary",
               "redirects_off_host": true
             }
@@ -32,11 +32,11 @@
             "digests": [
               {
                 "algorithm": "sha512",
-                "value": "f5bb8e84eb2b99de53f38b2cfaad68364bdcebace3007235c367678f03b628d18b09fc20ee214c25c85a6f3e6eb4cdb68fce9978337e8939ca1f35d76ecf8407",
+                "value": "8414e44f0a07f15e304020fdeae453fd4bccd68c4956172c77692fc4fb6431245414283335fab49c2d8ab4fd1ccec62324910a0bb743496b7eb3d5277e35e8dd",
                 "source": {
-                  "url": "https://cloud.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS",
+                  "url": "https://cloud.debian.org/images/cloud/trixie/20261208-2686/SHA512SUMS",
                   "format": "gnu",
-                  "filename": "debian-13-genericcloud-amd64-20261130-2678.qcow2"
+                  "filename": "debian-13-genericcloud-amd64-20261208-2686.qcow2"
                 }
               }
             ],
