@@ -1,0 +1,53 @@
+{
+  "distro": "freebsd",
+  "release": "15.2",
+  "builds": [
+    {
+      "build": "15.2",
+      "point_release": null,
+      "published_at": null,
+      "first_seen": "2026-12-13T05:25:07.487332032Z",
+      "osinfo": null,
+      "artifacts": [
+        {
+          "variant": "basic-cloudinit-zfs",
+          "default_variant": true,
+          "arch": "x86_64",
+          "format": "raw",
+          "compression": "xz",
+          "firmware": [],
+          "datasources": [
+            "nocloud"
+          ],
+          "ssh_key_injection": true,
+          "size": 669633344,
+          "locations": [
+            {
+              "url": "https://download.freebsd.org/releases/VM-IMAGES/15.2-RELEASE/amd64/Latest/FreeBSD-15.2-RELEASE-amd64-BASIC-CLOUDINIT-zfs.raw.xz",
+              "kind": "primary",
+              "redirects_off_host": false
+            }
+          ],
+          "integrity": {
+            "digests": [
+              {
+                "algorithm": "sha256",
+                "value": "f18c90d48b1988a8f0f277524102b3fb6e7837c17f77b43a06071becfe7bd672",
+                "source": {
+                  "url": "https://download.freebsd.org/releases/VM-IMAGES/15.2-RELEASE/amd64/Latest/CHECKSUM.SHA256",
+                  "format": "bsd",
+                  "filename": "FreeBSD-15.2-RELEASE-amd64-BASIC-CLOUDINIT-zfs.raw.xz"
+                }
+              }
+            ],
+            "signatures": [],
+            "http": {
+              "last_modified": "Fri, 11 Dec 2026 11:05:01 GMT",
+              "etag": "\"6b1bd8dd-27e9cb40\""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -3,16 +3,24 @@
   "name": "FreeBSD",
   "os_family": "bsd",
   "homepage": "https://www.freebsd.org/",
-  "checked_at": "2026-12-12T05:25:33.967649124Z",
+  "checked_at": "2026-12-13T05:25:07.487332032Z",
   "dev_channel": null,
   "releases": [
+    {
+      "id": "15.2",
+      "version": "15.2",
+      "title": "FreeBSD 15.2-RELEASE",
+      "aliases": [
+        "latest"
+      ],
+      "eol_date": null,
+      "osinfo": null
+    },
     {
       "id": "15.1",
       "version": "15.1",
       "title": "FreeBSD 15.1-RELEASE",
-      "aliases": [
-        "latest"
-      ],
+      "aliases": [],
       "eol_date": null,
       "osinfo": null
     },
