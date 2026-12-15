@@ -3,10 +3,10 @@
   "release": "noble",
   "builds": [
     {
-      "build": "20261017",
+      "build": "20261213",
       "point_release": null,
       "published_at": null,
-      "first_seen": "2026-10-18T05:27:23.358638722Z",
+      "first_seen": "2026-12-15T05:27:49.769329837Z",
       "osinfo": null,
       "artifacts": [
         {
@@ -20,10 +20,10 @@
             "nocloud"
           ],
           "ssh_key_injection": true,
-          "size": 621284352,
+          "size": 607870464,
           "locations": [
             {
-              "url": "https://cloud-images.ubuntu.com/server/releases/noble/release-20261017/ubuntu-24.04-server-cloudimg-amd64.img",
+              "url": "https://cloud-images.ubuntu.com/server/releases/noble/release-20261213/ubuntu-24.04-server-cloudimg-amd64.img",
               "kind": "primary",
               "redirects_off_host": false
             }
@@ -32,9 +32,9 @@
             "digests": [
               {
                 "algorithm": "sha256",
-                "value": "04e8f2461a16a44e78a370284471f29616cdd9baf1893df25807b71f985b6c94",
+                "value": "ce8aacfc51dca2628edf87901336f21d0443bb9961d8523e727f33d76c2c77e2",
                 "source": {
-                  "url": "https://cloud-images.ubuntu.com/server/releases/noble/release-20261017/SHA256SUMS",
+                  "url": "https://cloud-images.ubuntu.com/server/releases/noble/release-20261213/SHA256SUMS",
                   "format": "gnu",
                   "filename": "ubuntu-24.04-server-cloudimg-amd64.img"
                 }
@@ -42,15 +42,15 @@
             ],
             "signatures": [
               {
-                "url": "https://cloud-images.ubuntu.com/server/releases/noble/release-20261017/SHA256SUMS.gpg",
+                "url": "https://cloud-images.ubuntu.com/server/releases/noble/release-20261213/SHA256SUMS.gpg",
                 "kind": "pgp_detached",
-                "signs": "https://cloud-images.ubuntu.com/server/releases/noble/release-20261017/SHA256SUMS",
+                "signs": "https://cloud-images.ubuntu.com/server/releases/noble/release-20261213/SHA256SUMS",
                 "key_url": null
               }
             ],
             "http": {
-              "last_modified": "Sat, 17 Oct 2026 20:31:19 GMT",
-              "etag": "\"25080c00-65e0f29cd93d4\""
+              "last_modified": "Mon, 14 Dec 2026 16:31:27 GMT",
+              "etag": "\"243b5e00-6629a92c5c674\""
             }
           }
         }
