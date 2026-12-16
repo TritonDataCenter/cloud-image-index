@@ -3,7 +3,7 @@
   "name": "FreeBSD",
   "os_family": "bsd",
   "homepage": "https://www.freebsd.org/",
-  "checked_at": "2026-12-15T05:27:50.774451270Z",
+  "checked_at": "2026-12-16T05:22:08.671383154Z",
   "dev_channel": null,
   "releases": [
     {

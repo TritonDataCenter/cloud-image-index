@@ -3,10 +3,10 @@
   "release": "rolling",
   "builds": [
     {
-      "build": "20261201.633489",
+      "build": "20261215.640028",
       "point_release": null,
       "published_at": null,
-      "first_seen": "2026-12-02T05:29:08.554827218Z",
+      "first_seen": "2026-12-16T05:21:57.842241038Z",
       "osinfo": null,
       "artifacts": [
         {
@@ -20,10 +20,10 @@
             "nocloud"
           ],
           "ssh_key_injection": true,
-          "size": 570939392,
+          "size": 569732096,
           "locations": [
             {
-              "url": "https://geo.mirror.pkgbuild.com/images/v20261201.633489/Arch-Linux-x86_64-cloudimg-20261201.633489.qcow2",
+              "url": "https://geo.mirror.pkgbuild.com/images/v20261215.640028/Arch-Linux-x86_64-cloudimg-20261215.640028.qcow2",
               "kind": "primary",
               "redirects_off_host": false
             }
@@ -32,18 +32,18 @@
             "digests": [
               {
                 "algorithm": "sha256",
-                "value": "5f4797b16fa8a3eb8a0fcb1bb14ba779e5f229122a23c605715ad43a4d57f361",
+                "value": "3de1de012f79d1a1f7b06be245563f37074f02502361016419e3dcb35e64cb29",
                 "source": {
-                  "url": "https://geo.mirror.pkgbuild.com/images/v20261201.633489/Arch-Linux-x86_64-cloudimg-20261201.633489.qcow2.SHA256",
+                  "url": "https://geo.mirror.pkgbuild.com/images/v20261215.640028/Arch-Linux-x86_64-cloudimg-20261215.640028.qcow2.SHA256",
                   "format": "gnu",
-                  "filename": "Arch-Linux-x86_64-cloudimg-20261201.633489.qcow2"
+                  "filename": "Arch-Linux-x86_64-cloudimg-20261215.640028.qcow2"
                 }
               }
             ],
             "signatures": [],
             "http": {
-              "last_modified": "Tue, 01 Dec 2026 12:11:36 GMT",
-              "etag": "\"6b0eb978-2207d800\""
+              "last_modified": "Tue, 15 Dec 2026 12:11:21 GMT",
+              "etag": "\"6b212e69-21f56c00\""
             }
           }
         }
