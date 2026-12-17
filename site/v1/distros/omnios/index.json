@@ -3,7 +3,7 @@
   "name": "OmniOS",
   "os_family": "illumos",
   "homepage": "https://omnios.org/",
-  "checked_at": "2026-12-16T05:22:08.462467653Z",
+  "checked_at": "2026-12-17T05:22:15.958890571Z",
   "dev_channel": "bloody",
   "releases": [
     {
