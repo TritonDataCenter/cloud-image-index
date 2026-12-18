@@ -5,105 +5,105 @@
       "name": "Ubuntu",
       "os_family": "linux",
       "homepage": "https://ubuntu.com/",
-      "checked_at": "2026-12-17T05:22:26.225401539Z"
+      "checked_at": "2026-12-18T05:21:39.575408009Z"
     },
     {
       "id": "debian",
       "name": "Debian",
       "os_family": "linux",
       "homepage": "https://www.debian.org/",
-      "checked_at": "2026-12-17T05:23:31.339010666Z"
+      "checked_at": "2026-12-18T05:21:39.201015100Z"
     },
     {
       "id": "rocky",
       "name": "Rocky Linux",
       "os_family": "linux",
       "homepage": "https://rockylinux.org/",
-      "checked_at": "2026-12-17T05:22:15.549525898Z"
+      "checked_at": "2026-12-18T05:21:52.050671105Z"
     },
     {
       "id": "alma",
       "name": "AlmaLinux",
       "os_family": "linux",
       "homepage": "https://almalinux.org/",
-      "checked_at": "2026-12-17T05:22:16.164036384Z"
+      "checked_at": "2026-12-18T05:21:39.313573597Z"
     },
     {
       "id": "centos-stream",
       "name": "CentOS Stream",
       "os_family": "linux",
       "homepage": "https://www.centos.org/",
-      "checked_at": "2026-12-17T05:22:15.432572312Z"
+      "checked_at": "2026-12-18T05:21:39.232224338Z"
     },
     {
       "id": "fedora",
       "name": "Fedora",
       "os_family": "linux",
       "homepage": "https://fedoraproject.org/",
-      "checked_at": "2026-12-17T05:22:14.703458187Z"
+      "checked_at": "2026-12-18T05:21:54.047487929Z"
     },
     {
       "id": "oracle",
       "name": "Oracle Linux",
       "os_family": "linux",
       "homepage": "https://www.oracle.com/linux/",
-      "checked_at": "2026-12-17T05:22:27.046194783Z"
+      "checked_at": "2026-12-18T05:21:39.286897670Z"
     },
     {
       "id": "opensuse",
       "name": "openSUSE Leap",
       "os_family": "linux",
       "homepage": "https://www.opensuse.org/",
-      "checked_at": "2026-12-17T05:22:14.970482048Z"
+      "checked_at": "2026-12-18T05:21:39.465273492Z"
     },
     {
       "id": "alpine",
       "name": "Alpine Linux",
       "os_family": "linux",
       "homepage": "https://alpinelinux.org/",
-      "checked_at": "2026-12-17T05:22:14.763307824Z"
+      "checked_at": "2026-12-18T05:21:50.176406431Z"
     },
     {
       "id": "arch",
       "name": "Arch Linux",
       "os_family": "linux",
       "homepage": "https://archlinux.org/",
-      "checked_at": "2026-12-17T05:22:28.334591805Z"
+      "checked_at": "2026-12-18T05:21:59.087675956Z"
     },
     {
       "id": "freebsd",
       "name": "FreeBSD",
       "os_family": "bsd",
       "homepage": "https://www.freebsd.org/",
-      "checked_at": "2026-12-17T05:22:14.924173893Z"
+      "checked_at": "2026-12-18T05:22:59.182735554Z"
     },
     {
       "id": "openbsd",
       "name": "OpenBSD (community build)",
       "os_family": "bsd",
       "homepage": "https://bsd-cloud-image.org/",
-      "checked_at": "2026-12-17T05:22:15.767326166Z"
+      "checked_at": "2026-12-18T05:21:40.173840882Z"
     },
     {
       "id": "omnios",
       "name": "OmniOS",
       "os_family": "illumos",
       "homepage": "https://omnios.org/",
-      "checked_at": "2026-12-17T05:22:15.958890571Z"
+      "checked_at": "2026-12-18T05:21:40.145649802Z"
     },
     {
       "id": "smartos",
       "name": "SmartOS",
       "os_family": "illumos",
       "homepage": "https://smartos.org/",
-      "checked_at": "2026-12-17T05:22:15.353529610Z"
+      "checked_at": "2026-12-18T05:21:52.638195902Z"
     },
     {
       "id": "talos",
       "name": "Talos Linux",
       "os_family": "linux",
       "homepage": "https://www.talos.dev/",
-      "checked_at": "2026-12-17T05:22:16.329989685Z"
+      "checked_at": "2026-12-18T05:21:54.885635014Z"
     }
   ]
 }
