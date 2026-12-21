@@ -20,7 +20,7 @@
             "nocloud"
           ],
           "ssh_key_injection": false,
-          "size": 233026616,
+          "size": 233027652,
           "locations": [
             {
               "url": "https://factory.talos.dev/image/376567988ad370138ad8b2698212367b8edcb69b5fd68c80be1f2ec7d603b4ba/v1.14.8/nocloud-amd64.raw.xz",
