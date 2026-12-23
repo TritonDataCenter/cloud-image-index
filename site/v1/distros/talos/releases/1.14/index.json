@@ -3,10 +3,10 @@
   "release": "1.14",
   "builds": [
     {
-      "build": "1.14.8",
+      "build": "1.14.9",
       "point_release": null,
-      "published_at": "2026-12-09T11:45:46Z",
-      "first_seen": "2026-12-10T05:28:09.159015961Z",
+      "published_at": "2026-12-22T12:34:30Z",
+      "first_seen": "2026-12-23T05:22:22.933853137Z",
       "osinfo": null,
       "artifacts": [
         {
@@ -20,10 +20,10 @@
             "nocloud"
           ],
           "ssh_key_injection": false,
-          "size": 233027652,
+          "size": 233359440,
           "locations": [
             {
-              "url": "https://factory.talos.dev/image/376567988ad370138ad8b2698212367b8edcb69b5fd68c80be1f2ec7d603b4ba/v1.14.8/nocloud-amd64.raw.xz",
+              "url": "https://factory.talos.dev/image/376567988ad370138ad8b2698212367b8edcb69b5fd68c80be1f2ec7d603b4ba/v1.14.9/nocloud-amd64.raw.xz",
               "kind": "primary",
               "redirects_off_host": false
             }

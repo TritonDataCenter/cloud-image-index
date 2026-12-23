@@ -6,7 +6,7 @@
         "name": "Ubuntu",
         "os_family": "linux",
         "homepage": "https://ubuntu.com/",
-        "checked_at": "2026-12-22T05:22:55.468318029Z"
+        "checked_at": "2026-12-23T05:22:12.351680167Z"
       },
       "release": {
         "id": "stonking",
@@ -79,7 +79,7 @@
         "name": "Ubuntu",
         "os_family": "linux",
         "homepage": "https://ubuntu.com/",
-        "checked_at": "2026-12-22T05:22:55.468318029Z"
+        "checked_at": "2026-12-23T05:22:12.351680167Z"
       },
       "release": {
         "id": "resolute",
@@ -152,7 +152,7 @@
         "name": "Ubuntu",
         "os_family": "linux",
         "homepage": "https://ubuntu.com/",
-        "checked_at": "2026-12-22T05:22:55.468318029Z"
+        "checked_at": "2026-12-23T05:22:12.351680167Z"
       },
       "release": {
         "id": "noble",
@@ -223,7 +223,7 @@
         "name": "Ubuntu",
         "os_family": "linux",
         "homepage": "https://ubuntu.com/",
-        "checked_at": "2026-12-22T05:22:55.468318029Z"
+        "checked_at": "2026-12-23T05:22:12.351680167Z"
       },
       "release": {
         "id": "jammy",
@@ -294,7 +294,7 @@
         "name": "Debian",
         "os_family": "linux",
         "homepage": "https://www.debian.org/",
-        "checked_at": "2026-12-22T05:22:55.285284494Z"
+        "checked_at": "2026-12-23T05:22:10.794616522Z"
       },
       "release": {
         "id": "trixie",
@@ -360,7 +360,7 @@
         "name": "Debian",
         "os_family": "linux",
         "homepage": "https://www.debian.org/",
-        "checked_at": "2026-12-22T05:22:55.285284494Z"
+        "checked_at": "2026-12-23T05:22:10.794616522Z"
       },
       "release": {
         "id": "bookworm",
@@ -424,7 +424,7 @@
         "name": "Rocky Linux",
         "os_family": "linux",
         "homepage": "https://rockylinux.org/",
-        "checked_at": "2026-12-22T05:22:55.725479588Z"
+        "checked_at": "2026-12-23T05:22:10.974099187Z"
       },
       "release": {
         "id": "10",
@@ -497,7 +497,7 @@
         "name": "Rocky Linux",
         "os_family": "linux",
         "homepage": "https://rockylinux.org/",
-        "checked_at": "2026-12-22T05:22:55.725479588Z"
+        "checked_at": "2026-12-23T05:22:10.974099187Z"
       },
       "release": {
         "id": "9",
@@ -568,7 +568,7 @@
         "name": "Rocky Linux",
         "os_family": "linux",
         "homepage": "https://rockylinux.org/",
-        "checked_at": "2026-12-22T05:22:55.725479588Z"
+        "checked_at": "2026-12-23T05:22:10.974099187Z"
       },
       "release": {
         "id": "8",
@@ -632,7 +632,7 @@
         "name": "AlmaLinux",
         "os_family": "linux",
         "homepage": "https://almalinux.org/",
-        "checked_at": "2026-12-22T05:22:54.799600981Z"
+        "checked_at": "2026-12-23T05:22:25.322118829Z"
       },
       "release": {
         "id": "10",
@@ -705,7 +705,7 @@
         "name": "AlmaLinux",
         "os_family": "linux",
         "homepage": "https://almalinux.org/",
-        "checked_at": "2026-12-22T05:22:54.799600981Z"
+        "checked_at": "2026-12-23T05:22:25.322118829Z"
       },
       "release": {
         "id": "9",
@@ -776,7 +776,7 @@
         "name": "AlmaLinux",
         "os_family": "linux",
         "homepage": "https://almalinux.org/",
-        "checked_at": "2026-12-22T05:22:54.799600981Z"
+        "checked_at": "2026-12-23T05:22:25.322118829Z"
       },
       "release": {
         "id": "8",
@@ -847,7 +847,7 @@
         "name": "CentOS Stream",
         "os_family": "linux",
         "homepage": "https://www.centos.org/",
-        "checked_at": "2026-12-22T05:22:57.047495584Z"
+        "checked_at": "2026-12-23T05:22:21.432802994Z"
       },
       "release": {
         "id": "10",
@@ -913,7 +913,7 @@
         "name": "CentOS Stream",
         "os_family": "linux",
         "homepage": "https://www.centos.org/",
-        "checked_at": "2026-12-22T05:22:57.047495584Z"
+        "checked_at": "2026-12-23T05:22:21.432802994Z"
       },
       "release": {
         "id": "9",
@@ -977,7 +977,7 @@
         "name": "Fedora",
         "os_family": "linux",
         "homepage": "https://fedoraproject.org/",
-        "checked_at": "2026-12-22T05:22:56.411672597Z"
+        "checked_at": "2026-12-23T05:22:22.005926722Z"
       },
       "release": {
         "id": "45",
@@ -1050,7 +1050,7 @@
         "name": "Fedora",
         "os_family": "linux",
         "homepage": "https://fedoraproject.org/",
-        "checked_at": "2026-12-22T05:22:56.411672597Z"
+        "checked_at": "2026-12-23T05:22:22.005926722Z"
       },
       "release": {
         "id": "44",
@@ -1121,7 +1121,7 @@
         "name": "Oracle Linux",
         "os_family": "linux",
         "homepage": "https://www.oracle.com/linux/",
-        "checked_at": "2026-12-22T05:22:56.180121784Z"
+        "checked_at": "2026-12-23T05:22:10.990448454Z"
       },
       "release": {
         "id": "10",
@@ -1187,7 +1187,7 @@
         "name": "Oracle Linux",
         "os_family": "linux",
         "homepage": "https://www.oracle.com/linux/",
-        "checked_at": "2026-12-22T05:22:56.180121784Z"
+        "checked_at": "2026-12-23T05:22:10.990448454Z"
       },
       "release": {
         "id": "9",
@@ -1251,7 +1251,7 @@
         "name": "Oracle Linux",
         "os_family": "linux",
         "homepage": "https://www.oracle.com/linux/",
-        "checked_at": "2026-12-22T05:22:56.180121784Z"
+        "checked_at": "2026-12-23T05:22:10.990448454Z"
       },
       "release": {
         "id": "8",
@@ -1315,7 +1315,7 @@
         "name": "openSUSE Leap",
         "os_family": "linux",
         "homepage": "https://www.opensuse.org/",
-        "checked_at": "2026-12-22T05:22:56.052591283Z"
+        "checked_at": "2026-12-23T05:22:10.914317007Z"
       },
       "release": {
         "id": "16.1",
@@ -1328,10 +1328,10 @@
         "osinfo": null
       },
       "build": {
-        "build": "16.1-Build3.49",
+        "build": "16.1-Build4.6",
         "point_release": null,
         "published_at": null,
-        "first_seen": "2026-12-08T05:23:22.703790870Z",
+        "first_seen": "2026-12-23T05:22:10.914317007Z",
         "osinfo": null,
         "artifacts": [
           {
@@ -1345,10 +1345,10 @@
               "nocloud"
             ],
             "ssh_key_injection": true,
-            "size": 342416896,
+            "size": 342625792,
             "locations": [
               {
-                "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.x86_64-Cloud-Build3.49.qcow2",
+                "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.x86_64-Cloud-Build4.6.qcow2",
                 "kind": "primary",
                 "redirects_off_host": true
               }
@@ -1357,11 +1357,11 @@
               "digests": [
                 {
                   "algorithm": "sha256",
-                  "value": "e7b4451d32e7f00a96af0e97ab6d2cd09dc1b46ef197d5ab6ae0440b7eefe8bb",
+                  "value": "7d5854b691e736025e8d627e52a500fc25b144eb9f9bec5df9f1fb52312f403b",
                   "source": {
-                    "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.x86_64-Cloud-Build3.49.qcow2.sha256",
+                    "url": "https://download.opensuse.org/distribution/leap/16.1/appliances/Leap-16.1-Minimal-VM.x86_64-Cloud-Build4.6.qcow2.sha256",
                     "format": "gnu",
-                    "filename": "Leap-16.1-Minimal-VM.x86_64-Cloud-Build3.49.qcow2"
+                    "filename": "Leap-16.1-Minimal-VM.x86_64-Cloud-Build4.6.qcow2"
                   }
                 }
               ],
@@ -1381,7 +1381,7 @@
         "name": "openSUSE Leap",
         "os_family": "linux",
         "homepage": "https://www.opensuse.org/",
-        "checked_at": "2026-12-22T05:22:56.052591283Z"
+        "checked_at": "2026-12-23T05:22:10.914317007Z"
       },
       "release": {
         "id": "16.0",
@@ -1392,10 +1392,10 @@
         "osinfo": null
       },
       "build": {
-        "build": "16.0-Build18.123",
+        "build": "16.0-Build18.126",
         "point_release": null,
         "published_at": null,
-        "first_seen": "2026-12-16T05:21:58.325141952Z",
+        "first_seen": "2026-12-23T05:22:10.914317007Z",
         "osinfo": null,
         "artifacts": [
           {
@@ -1409,10 +1409,10 @@
               "nocloud"
             ],
             "ssh_key_injection": true,
-            "size": 340815360,
+            "size": 338782208,
             "locations": [
               {
-                "url": "https://download.opensuse.org/distribution/leap/16.0/appliances/Leap-16.0-Minimal-VM.x86_64-Cloud-Build18.123.qcow2",
+                "url": "https://download.opensuse.org/distribution/leap/16.0/appliances/Leap-16.0-Minimal-VM.x86_64-Cloud-Build18.126.qcow2",
                 "kind": "primary",
                 "redirects_off_host": true
               }
@@ -1421,11 +1421,11 @@
               "digests": [
                 {
                   "algorithm": "sha256",
-                  "value": "8b48f9d30db5e33f2543d6bfe1f30dd8eeaad382906d4129e7e00c2da5b9e42e",
+                  "value": "9a019f9a1204b1eac8c0779dae5e0ee7a697238cfafd1833325e467e60da3e8b",
                   "source": {
-                    "url": "https://download.opensuse.org/distribution/leap/16.0/appliances/Leap-16.0-Minimal-VM.x86_64-Cloud-Build18.123.qcow2.sha256",
+                    "url": "https://download.opensuse.org/distribution/leap/16.0/appliances/Leap-16.0-Minimal-VM.x86_64-Cloud-Build18.126.qcow2.sha256",
                     "format": "gnu",
-                    "filename": "Leap-16.0-Minimal-VM.x86_64-Cloud-Build18.123.qcow2"
+                    "filename": "Leap-16.0-Minimal-VM.x86_64-Cloud-Build18.126.qcow2"
                   }
                 }
               ],
@@ -1445,7 +1445,7 @@
         "name": "Alpine Linux",
         "os_family": "linux",
         "homepage": "https://alpinelinux.org/",
-        "checked_at": "2026-12-22T05:22:55.293969155Z"
+        "checked_at": "2026-12-23T05:22:23.604569457Z"
       },
       "release": {
         "id": "3.25",
@@ -1518,7 +1518,7 @@
         "name": "Alpine Linux",
         "os_family": "linux",
         "homepage": "https://alpinelinux.org/",
-        "checked_at": "2026-12-22T05:22:55.293969155Z"
+        "checked_at": "2026-12-23T05:22:23.604569457Z"
       },
       "release": {
         "id": "3.24",
@@ -1589,7 +1589,7 @@
         "name": "Alpine Linux",
         "os_family": "linux",
         "homepage": "https://alpinelinux.org/",
-        "checked_at": "2026-12-22T05:22:55.293969155Z"
+        "checked_at": "2026-12-23T05:22:23.604569457Z"
       },
       "release": {
         "id": "3.23",
@@ -1660,7 +1660,7 @@
         "name": "Alpine Linux",
         "os_family": "linux",
         "homepage": "https://alpinelinux.org/",
-        "checked_at": "2026-12-22T05:22:55.293969155Z"
+        "checked_at": "2026-12-23T05:22:23.604569457Z"
       },
       "release": {
         "id": "3.22",
@@ -1731,7 +1731,7 @@
         "name": "Arch Linux",
         "os_family": "linux",
         "homepage": "https://archlinux.org/",
-        "checked_at": "2026-12-22T05:22:55.669113246Z"
+        "checked_at": "2026-12-23T05:22:10.650715940Z"
       },
       "release": {
         "id": "rolling",
@@ -1797,7 +1797,7 @@
         "name": "FreeBSD",
         "os_family": "bsd",
         "homepage": "https://www.freebsd.org/",
-        "checked_at": "2026-12-22T05:23:04.348005336Z"
+        "checked_at": "2026-12-23T05:22:24.007619733Z"
       },
       "release": {
         "id": "15.2",
@@ -1863,7 +1863,7 @@
         "name": "FreeBSD",
         "os_family": "bsd",
         "homepage": "https://www.freebsd.org/",
-        "checked_at": "2026-12-22T05:23:04.348005336Z"
+        "checked_at": "2026-12-23T05:22:24.007619733Z"
       },
       "release": {
         "id": "15.1",
@@ -1927,7 +1927,7 @@
         "name": "FreeBSD",
         "os_family": "bsd",
         "homepage": "https://www.freebsd.org/",
-        "checked_at": "2026-12-22T05:23:04.348005336Z"
+        "checked_at": "2026-12-23T05:22:24.007619733Z"
       },
       "release": {
         "id": "14.5",
@@ -1991,7 +1991,7 @@
         "name": "FreeBSD",
         "os_family": "bsd",
         "homepage": "https://www.freebsd.org/",
-        "checked_at": "2026-12-22T05:23:04.348005336Z"
+        "checked_at": "2026-12-23T05:22:24.007619733Z"
       },
       "release": {
         "id": "14.4",
@@ -2055,7 +2055,7 @@
         "name": "OpenBSD (community build)",
         "os_family": "bsd",
         "homepage": "https://bsd-cloud-image.org/",
-        "checked_at": "2026-12-22T05:22:56.242634275Z"
+        "checked_at": "2026-12-23T05:22:12.517683142Z"
       },
       "release": {
         "id": "8.0",
@@ -2121,7 +2121,7 @@
         "name": "OmniOS",
         "os_family": "illumos",
         "homepage": "https://omnios.org/",
-        "checked_at": "2026-12-22T05:22:56.492146817Z"
+        "checked_at": "2026-12-23T05:22:10.352199041Z"
       },
       "release": {
         "id": "r151060",
@@ -2187,7 +2187,7 @@
         "name": "OmniOS",
         "os_family": "illumos",
         "homepage": "https://omnios.org/",
-        "checked_at": "2026-12-22T05:22:56.492146817Z"
+        "checked_at": "2026-12-23T05:22:10.352199041Z"
       },
       "release": {
         "id": "r151054r",
@@ -2253,7 +2253,7 @@
         "name": "OmniOS",
         "os_family": "illumos",
         "homepage": "https://omnios.org/",
-        "checked_at": "2026-12-22T05:22:56.492146817Z"
+        "checked_at": "2026-12-23T05:22:10.352199041Z"
       },
       "release": {
         "id": "20261207",
@@ -2319,7 +2319,7 @@
         "name": "SmartOS",
         "os_family": "illumos",
         "homepage": "https://smartos.org/",
-        "checked_at": "2026-12-22T05:22:55.899281923Z"
+        "checked_at": "2026-12-23T05:22:11.629095099Z"
       },
       "release": {
         "id": "rolling",
@@ -2383,7 +2383,7 @@
         "name": "Talos Linux",
         "os_family": "linux",
         "homepage": "https://www.talos.dev/",
-        "checked_at": "2026-12-22T05:22:56.958851919Z"
+        "checked_at": "2026-12-23T05:22:22.933853137Z"
       },
       "release": {
         "id": "1.14",
@@ -2396,10 +2396,10 @@
         "osinfo": null
       },
       "build": {
-        "build": "1.14.8",
+        "build": "1.14.9",
         "point_release": null,
-        "published_at": "2026-12-09T11:45:46Z",
-        "first_seen": "2026-12-10T05:28:09.159015961Z",
+        "published_at": "2026-12-22T12:34:30Z",
+        "first_seen": "2026-12-23T05:22:22.933853137Z",
         "osinfo": null,
         "artifacts": [
           {
@@ -2413,10 +2413,10 @@
               "nocloud"
             ],
             "ssh_key_injection": false,
-            "size": 233027652,
+            "size": 233359440,
             "locations": [
               {
-                "url": "https://factory.talos.dev/image/376567988ad370138ad8b2698212367b8edcb69b5fd68c80be1f2ec7d603b4ba/v1.14.8/nocloud-amd64.raw.xz",
+                "url": "https://factory.talos.dev/image/376567988ad370138ad8b2698212367b8edcb69b5fd68c80be1f2ec7d603b4ba/v1.14.9/nocloud-amd64.raw.xz",
                 "kind": "primary",
                 "redirects_off_host": false
               }
