@@ -3,13 +3,13 @@
   "name": "Talos Linux",
   "os_family": "linux",
   "homepage": "https://www.talos.dev/",
-  "checked_at": "2026-12-23T05:22:22.933853137Z",
+  "checked_at": "2026-12-24T05:22:32.735229796Z",
   "dev_channel": null,
   "releases": [
     {
-      "id": "1.14",
-      "version": "1.14",
-      "title": "Talos Linux 1.14",
+      "id": "1.15",
+      "version": "1.15",
+      "title": "Talos Linux 1.15",
       "aliases": [
         "latest"
       ],
