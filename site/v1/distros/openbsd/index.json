@@ -3,7 +3,7 @@
   "name": "OpenBSD (community build)",
   "os_family": "bsd",
   "homepage": "https://bsd-cloud-image.org/",
-  "checked_at": "2026-12-25T05:21:53.204511072Z",
+  "checked_at": "2026-12-26T05:22:01.684479309Z",
   "dev_channel": null,
   "releases": [
     {
