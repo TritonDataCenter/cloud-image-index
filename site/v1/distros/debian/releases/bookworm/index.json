@@ -3,10 +3,10 @@
   "release": "bookworm",
   "builds": [
     {
-      "build": "20261217-2695",
+      "build": "20261231-2709",
       "point_release": "12.15",
       "published_at": null,
-      "first_seen": "2026-12-18T05:21:39.201015100Z",
+      "first_seen": "2027-01-01T05:24:32.725393090Z",
       "osinfo": null,
       "artifacts": [
         {
@@ -20,10 +20,10 @@
             "nocloud"
           ],
           "ssh_key_injection": true,
-          "size": 348520960,
+          "size": 348323840,
           "locations": [
             {
-              "url": "https://cloud.debian.org/images/cloud/bookworm/20261217-2695/debian-12-genericcloud-amd64-20261217-2695.qcow2",
+              "url": "https://cloud.debian.org/images/cloud/bookworm/20261231-2709/debian-12-genericcloud-amd64-20261231-2709.qcow2",
               "kind": "primary",
               "redirects_off_host": true
             }
@@ -32,11 +32,11 @@
             "digests": [
               {
                 "algorithm": "sha512",
-                "value": "13fdbdd402156a8ba32e985c5fdf25288d6be4e0adb24a99ae3201335d0ccc960cdb484dcb9378ed7706cf56f3294bba74a4e81e2def278f3e7881abbd16d368",
+                "value": "2e8ea19e17d3c400e95e2b7fdcc3da13ef2f75468fa4feb5e10280698ba56465e02c9b59adf609bac06e8f3302a0b0dd4fd2e339f0149807bd5f7955b4095f8d",
                 "source": {
-                  "url": "https://cloud.debian.org/images/cloud/bookworm/20261217-2695/SHA512SUMS",
+                  "url": "https://cloud.debian.org/images/cloud/bookworm/20261231-2709/SHA512SUMS",
                   "format": "gnu",
-                  "filename": "debian-12-genericcloud-amd64-20261217-2695.qcow2"
+                  "filename": "debian-12-genericcloud-amd64-20261231-2709.qcow2"
                 }
               }
             ],
